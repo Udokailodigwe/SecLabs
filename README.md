@@ -23,6 +23,7 @@ Security operations lab portfolio. Each case folder documents the objective, env
 | [13 — Cybersecurity incident management and response planning](labs/13-incident-management-plan/) | AI-enabled threats, supply-chain compromise and cloud intrusion | Mandiant threat research, SIEM/EDR response planning | Proposed response plan with P1–P4 recovery targets and escalation procedures |
 | [14 — Network attack simulation](labs/14-network-attack-simulation/) | ARP poisoning, HTTP interception, MAC flooding and phishing setup | Kali, Ubuntu, Windows Server 2022, Wireshark, SET | HTTP requests captured; TCP connectivity validated; email delivery failed |
 | [15 — Digital forensics and Autopsy](labs/15-digital-forensics-autopsy/) | Alpine live artifacts, disk acquisition and offline forensic examination | Hyper-V, Alpine, Kali, Autopsy, dd | 10 GiB image acquired; three partitions identified; MD5 validation passed |
+| [16 — OWASP ZAP web application assessment](labs/16-owasp-zap-mutillidae-web-assessment/) | Mutillidae II automated scanning and report review | Kali, Ubuntu, Docker, OWASP ZAP | 18 alert types (5 high, 5 medium, 6 low, 2 informational); not independently verified |
 
 ## Featured
 
@@ -50,6 +51,8 @@ Security operations lab portfolio. Each case folder documents the objective, env
 - **[Network attack simulation](labs/14-network-attack-simulation/docs/network-attack-analysis.md)** — ARP poisoning, HTTP exposure, MAC flooding and listener validation.
 
 - **[Digital forensics and Autopsy](labs/15-digital-forensics-autopsy/docs/forensic-analysis.md)** — Live artifact collection, raw disk imaging, hashing and evidence integrity validation.
+
+- **[OWASP ZAP web application assessment](labs/16-owasp-zap-mutillidae-web-assessment/docs/zap-assessment.md)** — Mutillidae II application discovery, automated scanning, risk-rated alert analysis and HTML report review.
 
 ## How a lab is stored
 

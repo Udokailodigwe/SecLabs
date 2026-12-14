@@ -25,7 +25,7 @@ Security operations lab portfolio. Each case folder documents the objective, env
 | [15 — Digital forensics and Autopsy](labs/15-digital-forensics-autopsy/) | Alpine live artifacts, disk acquisition and offline forensic examination | Hyper-V, Alpine, Kali, Autopsy, dd | 10 GiB image acquired; three partitions identified; MD5 validation passed |
 | [16 — OWASP ZAP web application assessment](labs/16-owasp-zap-mutillidae-web-assessment/) | Mutillidae II automated scanning and report review | Kali, Ubuntu, Docker, OWASP ZAP | 18 alert types (5 high, 5 medium, 6 low, 2 informational); not independently verified |
 | [17 — Brute-force attack simulation](labs/17-brute-force-acccheck-medusa/) | Controlled SMB and SSH password-guessing assessment | Kali, Windows Server 2022, Acccheck, Medusa | 3 distinct SMB accounts and 2 SSH users authenticated in recorded tests |
-| [18 — Nessus four-host vulnerability assessment](labs/18-nessus-four-host-vulnerability-assessment/) | Network scans and CVSS-based reporting for four VMs | Hyper-V, Nessus, Windows Server 2008 R2/2012 R2, Ubuntu, Kali | 73 results; 6 scored findings (CVSS 2.0+) |
+| [18 — Nessus five-host vulnerability assessment](labs/18-nessus-four-host-vulnerability-assessment/) | Network scans and CVSS-based reporting for five VMs | Hyper-V, Nessus, Windows Server 2008 R2/2012 R2/2022, Ubuntu, Kali | 114 results; 8 scored findings (CVSS 2.0+) |
 
 ## Featured
 
@@ -58,7 +58,7 @@ Security operations lab portfolio. Each case folder documents the objective, env
 
 - **[Brute-force attack simulation](labs/17-brute-force-acccheck-medusa/docs/brute-force-analysis.md)** — Controlled Active Directory password-guessing assessment over SMB and SSH; passwords omitted from documentation.
 
-- **[Nessus four-host vulnerability assessment](labs/18-nessus-four-host-vulnerability-assessment/docs/vulnerability-assessment.md)** — Four Hyper-V VM scans, six CVSS 2.0+ findings, remediation recommendations and report evidence.
+- **[Nessus five-host vulnerability assessment](labs/18-nessus-four-host-vulnerability-assessment/docs/vulnerability-assessment.md)** — Five Hyper-V VM scans, eight CVSS 2.0+ findings, remediation recommendations and report evidence.
 
 ## How a lab is stored
 
